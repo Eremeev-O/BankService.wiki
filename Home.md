@@ -19,8 +19,6 @@
 
 ## REST API Documentation
 
-Документация доступна по адресу: `http://localhost:8080/swagger-ui.html`
-
 **Ключевые эндпоинты:**
 *   `GET /recommendation/{user_id}` — Получение списка офферов.
 *   `POST /rule` — Создание динамического правила.
